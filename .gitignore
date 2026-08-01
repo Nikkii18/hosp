@@ -1,0 +1,5 @@
+.env.example
+node_modules/
+.env
+.node_modules/
+E:\hosp\server\.env.example
